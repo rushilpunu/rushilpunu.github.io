@@ -1,0 +1,1 @@
+import{g as o}from"./profile.BmXR0UpC.js";const t=o();t&&document.querySelectorAll(".guide-card").forEach(e=>{e.dataset.applies.split(",").includes(t.status)&&e.querySelector(".for-you")?.classList.remove("hidden")});

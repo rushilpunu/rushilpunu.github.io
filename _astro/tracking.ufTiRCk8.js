@@ -1,0 +1,1 @@
+function c(r,a={}){const e=window.gtag;return e?new Promise(t=>{setTimeout(t,1e3);const o=new URL(location.href);for(const n of["zip","grade","a","b","deps"])o.searchParams.delete(n);e("event",r,{...a,page_location:o.href,transport_type:"beacon",event_callback:()=>t()})}):Promise.resolve()}export{c as t};

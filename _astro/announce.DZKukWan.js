@@ -1,0 +1,1 @@
+const i={set:(e,n)=>setTimeout(e,n),clear:e=>clearTimeout(e)};function r(e,n=600,o=i){let t;return c=>{t!==void 0&&o.clear(t),t=o.set(()=>{t=void 0,e.textContent!==c&&(e.textContent=c)},n)}}export{r as c};
